@@ -1,0 +1,9 @@
+LYONZONE TECHNOLOGIES — ADSENSE SETUP
+Publisher: pub-8259848883988066
+1. Review policy drafts against actual business practices. Back up existing site and preserve any other authorized ads.txt entries. Upload the HTML, ads.txt, robots.txt and sitemap.xml to the domain root.
+2. In AdSense > Sites, add lyonzone.com and select the meta tag or ads.txt verification method. Both are already included. Verify the exact seller line against your account.
+3. Configure Google Privacy & messaging or another Google-certified CMP where required (EEA, UK, Switzerland), and other applicable privacy messages.
+4. Check HTTPS, crawl access and mobile navigation. Request review.
+5. After approval and consent setup, enable Auto ads if desired and add the following code inside the head of substantive content pages (homepage, software details and guides). Exclude contact, payment and policy pages.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8259848883988066" crossorigin="anonymous"></script>
+The live ad script is intentionally not active yet. Verification meta tags are included on every HTML page. Approval is not guaranteed.
